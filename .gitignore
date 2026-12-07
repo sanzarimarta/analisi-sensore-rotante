@@ -1,0 +1,17 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+
+# Dati sperimentali: cartella creata dagli script, resta locale
+/data/
+
+# Report e grafici generati: cartella creata dagli script, resta locale
+/reports/
+
+# Editor e sistema operativo
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
