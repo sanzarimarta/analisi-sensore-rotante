@@ -38,6 +38,12 @@ Per confrontare il file non rotante con più misure normali, ripetere `--fixed "
 
 Le variabili polari disponibili sono `PM1`, `PM2.5`, `PM4`, `PM10`, `VOC`, `NOX`, `RH` e `T`. I grafici polari richiedono almeno tre coppie valide e tre angoli distinti; i file senza `Degree` o con angolo costante vengono saltati.
 
+## Come leggere un grafico polare
+
+Ogni punto rappresenta una riga del CSV con valori validi per `Degree` e per la variabile scelta. L'angolo del punto è l'orientamento del sensore: 0° è in alto; con `CW` gli angoli aumentano in senso orario, con `CCW` in senso antiorario. La distanza dal centro rappresenta il valore misurato e il colore ripete lo stesso valore (viola per i valori più bassi, giallo per quelli più alti). I punti non vengono mediati né collegati: misure ripetute allo stesso angolo possono sovrapporsi o disporsi lungo la stessa direzione.
+
+Il raggio rappresenta una misura, non una distanza fisica: il grafico mostra come varia la misura con l'orientamento. Le scale radiali e cromatiche sono automatiche per ogni figura; controllale prima di confrontare grafici diversi.
+
 ## Analisi incluse
 
 - Serie temporali di PM1, PM2.5, PM4, PM10, VOC, NOX, umidità e temperatura.
